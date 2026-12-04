@@ -7,7 +7,7 @@ require (
 	github.com/cheekybits/genny v0.0.0-20170328200008-9127e812e1e9 // indirect
 	github.com/golang/mock v0.0.0-20190508161146-9fa652df1129
 	github.com/golang/protobuf v1.3.1
-	github.com/gorilla/websocket v1.4.0
+	github.com/gorilla/websocket v1.5.3
 	github.com/hashicorp/golang-lru v0.0.0-20180201235237-0fb14efe8c47 // indirect
 	github.com/kr/pretty v0.1.0 // indirect
 	github.com/kubeedge/beehive v0.0.0
@@ -16,7 +16,7 @@ require (
 	github.com/lucas-clemente/quic-go-certificates v0.0.0-20160823095156-d2f86524cced // indirect
 	github.com/onsi/ginkgo v1.11.0 // indirect
 	github.com/onsi/gomega v1.8.1 // indirect
-	golang.org/x/sys v0.0.0-20190322080309-f49334f85ddc // indirect
+	golang.org/x/sys v0.0.0-20220412211240-33da011f77ad // indirect
 	gopkg.in/check.v1 v1.0.0-20190902080502-41f04d3bba15 // indirect
 	k8s.io/klog/v2 v2.2.0
 )
